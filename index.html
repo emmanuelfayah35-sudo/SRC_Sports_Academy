@@ -1,0 +1,905 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Welcome to Pentvars Sports Academy at Pentecost University. Discover our sports programmes, events, coaches and training opportunities.">
+
+    <meta name="keywords" content="Pentvars, Sports Academy, Pentecost University, Football, Rugby, Volleyball, Taekwondo, Judo">
+
+    <meta name="author" content="Pentvars Sports Academy">
+
+    <title>Home | Pentvars Sports Academy</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+      href="https://code.jquery.com/ui/1.13.3/themes/base/jquery-ui.css">
+</head>
+
+<body>
+
+    <!-- ACCESSIBILITY: SKIP NAVIGATION -->
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <!-- ACADEMY LOGO -->
+            <a href="index.html" class="logo" aria-label="Pentvars Sports Academy Home">
+
+                <img
+                    src="images/src-sports-academy-logo.png"
+                    alt="Pentvars Sports Academy official logo"
+                >
+
+                <div class="logo-text">
+                    PENTVARS
+                    <span>SPORTS ACADEMY</span>
+                </div>
+
+            </a>
+
+            <!-- MOBILE MENU BUTTON -->
+            <button
+                class="nav-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="main-navigation"
+            >
+                ☰
+            </button>
+
+            <!-- NAVIGATION -->
+            <nav
+                class="main-nav"
+                id="main-navigation"
+                aria-label="Main navigation"
+            >
+
+                <a href="index.html" class="active" aria-current="page">Home</a>
+
+                <a href="about.html">About</a>
+
+                <a href="activities.html">Sports</a>
+
+                <a href="blog.html">Blog</a>
+
+                <a href="events.html">Events</a>
+
+                <a href="team-coaches.html">Our Team</a>
+
+                <a href="register.html">Register</a>
+
+                <a href="booking.html" class="btn btn-gold">
+                    Book Online
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="container hero-container">
+
+                <!-- HERO TEXT -->
+                <div class="hero-content">
+
+                    <p class="hero-label">
+                        WELCOME TO PENTVARS SPORTS ACADEMY
+                    </p>
+
+                    <h1>
+                        Train Hard.
+                        <span>Compete Strong.</span>
+                        Achieve Greatness.
+                    </h1>
+
+                    <p>
+                        Discover your potential, develop your talent
+                        and become part of a sporting community built
+                        on excellence, teamwork and sportsmanship.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a href="booking.html" class="btn btn-gold">
+                            Book a Session
+                        </a>
+
+                        <a href="activities.html" class="btn btn-outline">
+                            Explore Our Sports
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- HERO BACKGROUND VIDEO -->
+                <div class="hero-media">
+
+                    <video
+                        autoplay
+                        muted
+                        loop
+                        playsinline
+                        preload="metadata"
+                        aria-label="Sports training and activities at Pentvars Sports Academy"
+                    >
+
+                        <source
+                            src="videos/academy-hero.mp4"
+                            type="video/mp4"
+                        >
+
+                        Your browser does not support HTML5 video.
+
+                    </video>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SEARCH SECTION -->
+        <section class="section">
+
+            <div class="container">
+
+                <h2 class="section-title">
+                    Discover Pentvars Sports Academy
+                </h2>
+
+                <p class="section-description">
+                    Search our website to discover sports programmes,
+                    events, activities and registration information.
+                </p>
+
+                <form
+                    action="#"
+                    method="get"
+                    role="search"
+                    id="site-search-form"
+                >
+
+                    <label for="site-search" class="visually-hidden">
+                        Search website content
+                    </label>
+
+                    <input
+                        type="search"
+                        id="site-search"
+                        name="search"
+                        placeholder="Search sports, events and activities..."
+                    >
+
+                    <button type="submit" class="btn btn-primary">
+                        Search
+                    </button>
+
+                </form>
+
+                <p id="search-message" aria-live="polite"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SPORTS SECTION -->
+        <section class="section" id="sports">
+
+            <div class="container">
+
+                <h2 class="section-title">
+                    Explore Our Sports
+                </h2>
+
+                <p class="section-description">
+                    From team competitions to individual sporting
+                    disciplines, discover the activities available
+                    at our academy.
+                </p>
+
+
+                <div class="sports-grid">
+
+                    <!-- FOOTBALL -->
+                    <article class="sport-card">
+
+                        <img
+                            src="images/football.jpg"
+                            alt="Football players training on a football pitch"
+                            loading="lazy"
+                        >
+
+                        <div class="sport-card-content">
+
+                            <h3>Football</h3>
+
+                            <p>
+                                Develop football skills, teamwork,
+                                discipline and competitive excellence.
+                            </p>
+
+                            <a href="activities.html" class="btn btn-primary">
+                                Explore Football
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- RUGBY -->
+                    <article class="sport-card">
+
+                        <img
+                            src="images/rugby.jpg"
+                            alt="Rugby players participating in a match"
+                            loading="lazy"
+                        >
+
+                        <div class="sport-card-content">
+
+                            <h3>Rugby</h3>
+
+                            <p>
+                                Build strength, courage, teamwork
+                                and sporting discipline.
+                            </p>
+
+                            <a href="activities.html" class="btn btn-primary">
+                                Explore Rugby
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- BALLET -->
+                    <article class="sport-card">
+
+                        <img
+                            src="images/ballet.jpg"
+                            alt="Ballet dancers practising a dance routine"
+                            loading="lazy"
+                        >
+
+                        <div class="sport-card-content">
+
+                            <h3>Ballet</h3>
+
+                            <p>
+                                Improve flexibility, balance,
+                                coordination and artistic expression.
+                            </p>
+
+                            <a href="activities.html" class="btn btn-primary">
+                                Explore Ballet
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- TABLE TENNIS -->
+                    <article class="sport-card">
+
+                        <img
+                            src="images/table-tennis.jpg"
+                            alt="Athletes playing table tennis"
+                            loading="lazy"
+                        >
+
+                        <div class="sport-card-content">
+
+                            <h3>Table Tennis</h3>
+
+                            <p>
+                                Improve concentration, speed,
+                                precision and competitive skills.
+                            </p>
+
+                            <a href="activities.html" class="btn btn-primary">
+                                Explore Table Tennis
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- HANDBALL -->
+                    <article class="sport-card">
+
+                        <img
+                            src="images/handball.jpg"
+                            alt="Handball players competing on a court"
+                            loading="lazy"
+                        >
+
+                        <div class="sport-card-content">
+
+                            <h3>Handball</h3>
+
+                            <p>
+                                Experience fast-paced competition,
+                                teamwork and tactical development.
+                            </p>
+
+                            <a href="activities.html" class="btn btn-primary">
+                                Explore Handball
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- GYMNASTICS -->
+                    <article class="sport-card">
+
+                        <img
+                            src="images/gymnastics.jpg"
+                            alt="Gymnast performing an athletic routine"
+                            loading="lazy"
+                        >
+
+                        <div class="sport-card-content">
+
+                            <h3>Gymnastics</h3>
+
+                            <p>
+                                Develop flexibility, strength,
+                                coordination and body control.
+                            </p>
+
+                            <a href="activities.html" class="btn btn-primary">
+                                Explore Gymnastics
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- WRESTLING -->
+                    <article class="sport-card">
+
+                        <img
+                            src="images/wrestling.jpg"
+                            alt="Wrestlers competing on a wrestling mat"
+                            loading="lazy"
+                        >
+
+                        <div class="sport-card-content">
+
+                            <h3>Wrestling</h3>
+
+                            <p>
+                                Build physical strength, discipline,
+                                determination and technique.
+                            </p>
+
+                            <a href="activities.html" class="btn btn-primary">
+                                Explore Wrestling
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- TAEKWONDO -->
+                    <article class="sport-card">
+
+                        <img
+                            src="images/taekwondo.jpg"
+                            alt="Taekwondo athletes practising martial arts"
+                            loading="lazy"
+                        >
+
+                        <div class="sport-card-content">
+
+                            <h3>Taekwondo</h3>
+
+                            <p>
+                                Learn martial arts, self-discipline,
+                                confidence and self-control.
+                            </p>
+
+                            <a href="activities.html" class="btn btn-primary">
+                                Explore Taekwondo
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- JUDO -->
+                    <article class="sport-card">
+
+                        <img
+                            src="images/judo.jpg"
+                            alt="Judo athletes practising on a training mat"
+                            loading="lazy"
+                        >
+
+                        <div class="sport-card-content">
+
+                            <h3>Judo</h3>
+
+                            <p>
+                                Develop balance, technique,
+                                respect and physical fitness.
+                            </p>
+
+                            <a href="activities.html" class="btn btn-primary">
+                                Explore Judo
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- VOLLEYBALL -->
+                    <article class="sport-card">
+
+                        <img
+                            src="images/volleyball.jpg"
+                            alt="Volleyball players competing on a court"
+                            loading="lazy"
+                        >
+
+                        <div class="sport-card-content">
+
+                            <h3>Volleyball</h3>
+
+                            <p>
+                                Strengthen coordination, teamwork,
+                                agility and communication.
+                            </p>
+
+                            <a href="activities.html" class="btn btn-primary">
+                                Explore Volleyball
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="section" id="about">
+
+            <div class="container">
+
+                <h2 class="section-title">
+                    More Than Just Sports
+                </h2>
+
+                <p class="section-description">
+
+                    Pentvars Sports Academy is an initiative of the
+                    Student Representative Council aimed at promoting
+                    sports, developing talent and uplifting the image
+                    of the university and surrounding community.
+
+                    We believe in excellence, teamwork,
+                    discipline and sportsmanship.
+
+                </p>
+
+                <a href="about.html" class="btn btn-primary">
+                    Learn About Us
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACADEMY VALUES -->
+        <section class="section">
+
+            <div class="container">
+
+                <h2 class="section-title">
+                    Our Sporting Values
+                </h2>
+
+                <div class="content-grid">
+
+                    <article class="content-card">
+
+                        <h3>Excellence</h3>
+
+                        <p>
+                            Encouraging every athlete to discover
+                            and develop their full potential.
+                        </p>
+
+                    </article>
+
+                    <article class="content-card">
+
+                        <h3>Teamwork</h3>
+
+                        <p>
+                            Building strong relationships through
+                            cooperation and shared goals.
+                        </p>
+
+                    </article>
+
+                    <article class="content-card">
+
+                        <h3>Sportsmanship</h3>
+
+                        <p>
+                            Promoting respect, discipline,
+                            fairness and integrity in sports.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LATEST NEWS -->
+        <section class="section">
+
+            <div class="container">
+
+                <h2 class="section-title">
+                    Latest News and Updates
+                </h2>
+
+                <p class="section-description">
+                    Keep up with academy activities, sporting
+                    achievements and community events.
+                </p>
+
+                <div class="content-grid">
+
+                    <article class="content-card">
+
+                        <h3>Academy News</h3>
+
+                        <p>
+                            Read updates about our programmes,
+                            training and sporting activities.
+                        </p>
+
+                        <a href="blog.html" class="btn btn-primary">
+                            Read Our Blog
+                        </a>
+
+                    </article>
+
+
+                    <article class="content-card">
+
+                        <h3>Upcoming Events</h3>
+
+                        <p>
+                            Discover competitions and activities
+                            happening at the academy.
+                        </p>
+
+                        <a href="events.html" class="btn btn-primary">
+                            View Events
+                        </a>
+
+                    </article>
+
+
+                    <article class="content-card">
+
+                        <h3>Meet Our Team</h3>
+
+                        <p>
+                            Get to know the coaches, trainers
+                            and sporting team members.
+                        </p>
+
+                        <a href="team-coaches.html" class="btn btn-primary">
+                            Meet Our Team
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+<!-- PENTECOST UNIVERSITY SOCIAL MEDIA -->
+<section class="section" aria-labelledby="x-feed-title">
+    <div class="container">
+
+        <h2 id="x-feed-title">
+            Latest Updates from Pentecost University
+        </h2>
+
+        <p>
+            Follow Pentecost University for news, announcements
+            and campus updates.
+        </p>
+
+     <a
+    href="https://x.com/Pentvars"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="btn btn-primary"
+    title="Visit Pentecost University on X"
+>
+        >
+            Follow Pentecost University on X
+        </a>
+
+    </div>
+</section>
+
+        <!-- SPORTS MEDIA COVERAGE -->
+        <section class="section">
+
+            <div class="container">
+
+                <h2 class="section-title">
+                    Global Sports and Inspiration
+                </h2>
+
+                <p class="section-description">
+                    Explore international sporting news,
+                    competitions and inspiring achievements.
+                </p>
+
+                <div class="content-grid">
+
+                    <article class="content-card">
+
+                        <h3>Olympic Games</h3>
+
+                        <p>
+                            Discover international sporting
+                            competitions and Olympic achievements.
+                        </p>
+
+                        <a
+                            href="https://olympics.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Visit Olympics
+                        </a>
+
+                    </article>
+
+
+                    <article class="content-card">
+
+                        <h3>World Athletics</h3>
+
+                        <p>
+                            Explore global athletics competitions
+                            and sporting developments.
+                        </p>
+
+                        <a
+                            href="https://worldathletics.org/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Visit World Athletics
+                        </a>
+
+                    </article>
+
+
+                    <article class="content-card">
+
+                        <h3>FIFA</h3>
+
+                        <p>
+                            Follow international football news,
+                            competitions and achievements.
+                        </p>
+
+                        <a
+                            href="https://www.fifa.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Visit FIFA
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- NEWSLETTER -->
+        <section class="section">
+
+            <div class="container">
+
+                <h2 class="section-title">
+                    Stay Connected
+                </h2>
+
+                <p class="section-description">
+                    Subscribe to our newsletter to receive
+                    academy news, events and sporting updates.
+                </p>
+
+                               <form action="#" method="post" id="newsletter-form">
+
+                    <div class="form-group">
+
+                        <label for="newsletter-email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="newsletter-email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            required
+                        >
+
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Subscribe Now
+                    </button>
+
+                    <p id="newsletter-feedback" role="status" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div>
+
+                    <h3>Pentvars Sports Academy</h3>
+
+                    <p>
+                        Promoting excellence, teamwork
+                        and sportsmanship through sports.
+                    </p>
+
+                </div>
+
+
+                <div>
+
+                    <h3>Quick Links</h3>
+
+                    <a href="about.html">About Us</a><br>
+
+                    <a href="activities.html">Sports Activities</a><br>
+
+                    <a href="events.html">Events</a><br>
+
+                    <a href="booking.html">Book Online</a><br>
+
+                    <a href="register.html">Register</a>
+
+                </div>
+
+
+                <div>
+
+                    <h3>Connect With Us</h3>
+
+                    <a href="https://www.facebook.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Facebook
+                    </a><br>
+
+                    <a href="https://www.instagram.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Instagram
+                    </a><br>
+
+                    <a href="https://www.youtube.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        YouTube
+                    </a><br>
+
+                    <a href="https://x.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        X (Twitter)
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; <span id="copyright-year">2026</span>
+                    Pentvars Sports Academy.
+                    All Rights Reserved.
+                </p>
+
+                <p>
+    Total Homepage Views: <span id="page-views">0</span>
+</p>
+
+                <p>
+                    Pentecost University
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- EXTERNAL JAVASCRIPT -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.3/jquery-ui.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
